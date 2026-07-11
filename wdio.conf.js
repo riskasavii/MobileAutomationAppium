@@ -1,3 +1,5 @@
+const path = require('path');
+
 exports.config = {
     runner: 'local',
     port: 4723, 
@@ -12,7 +14,7 @@ exports.config = {
         'appium:deviceName': 'emulator-5554',
         'appium:platformVersion': '11',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': 'D:\\\\riskasavi\\\\MobileAutomation\\\\app\\\\sauce-labs.2.7.1.apk',
+        'appium:app': path.join(__dirname, 'app', 'sauce-labs.2.7.1.apk'),
         'appium:appWaitActivity': '*',
         'appium:autoGrantPermissions': true,
 
